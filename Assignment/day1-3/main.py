@@ -7,5 +7,6 @@ a = 7
 b = 5
 print(a, b)
 swapping(a, b)
-print(a, b)
+
+
 
