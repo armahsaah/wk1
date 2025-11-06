@@ -1,0 +1,4 @@
+<<<<<<< HEAD
+ Add new content
+This is the file changes
+>>>>>>> new_branch
